@@ -1,1 +1,10 @@
 Team -12
+
+##TEAM INFORMATION
+
+|SNO|STUDENT NAME|USN         |ROLL NO|
+|---|----------- |------------|-------|
+|1  |BHIMASHANKAR |01FE21BCS178|1129   |
+|2  |ATHUL   |01FE21B|11  |
+|3  |AKSHATA  |01FE21B|11   |
+|4  |CHETAN  |01FE21BEE|11   |
